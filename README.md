@@ -6,6 +6,8 @@
 
 > A prototype. Faces are personal data: use it only with consent.
 
+**[Live demo](https://faceidentify.vercel.app)**
+
 ## Features
 
 - Consent before enrolment
